@@ -351,9 +351,9 @@ h3{font-weight:500}
 .pin-h{z-index:2;align-self:start;justify-self:center;padding:clamp(5rem,14vh,9rem) var(--gut) 0;text-align:center;color:#fff}
 .pin-t{z-index:2;align-self:end;justify-self:center;display:grid;grid-template-columns:1fr minmax(0,24rem);align-items:end;gap:.4rem 4rem;width:100%;max-width:84rem;padding:0 var(--gut) clamp(2rem,5vh,3.4rem)}.pin-t .huge{color:#f7f0e4;font-size:clamp(2.3rem,1.3rem + 2.7vw,4.2rem);grid-row:span 2;text-shadow:0 0 2.4rem rgba(14,20,28,.55)}.pin-t p:not(.huge){max-width:34rem;font-size:1.12rem}.pin .go{color:#fff}
 @supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference) and (min-height:30rem){
-.pin{height:260vh}.pin-s{position:sticky;top:0;height:100svh}
-.pin-p{animation:opens linear both;animation-timeline:--pin;animation-range:contain 0% contain 62%}.pin-p .pic{animation:nearer linear both;animation-timeline:--pin;animation-range:cover 0% contain 70%}.pin-p::after{background:linear-gradient(0deg,rgba(14,20,28,.88),rgba(14,20,28,.68) 11rem,transparent 26rem);animation:dim linear both;animation-timeline:--pin;animation-range:contain 42% contain 66%}
-.pin-h{animation:goes linear both;animation-timeline:--pin;animation-range:contain 30% contain 55%}.pin-t{animation:comes linear both;animation-timeline:--pin;animation-range:contain 52% contain 74%}.pin-t:focus-within{animation:none}
+.pin{height:155vh}.pin-s{position:sticky;top:0;height:100svh}
+.pin-p{animation:opens linear both;animation-timeline:--pin;animation-range:entry 60% contain 45%}.pin-p .pic{animation:nearer linear both;animation-timeline:--pin;animation-range:cover 0% contain 60%}.pin-p::after{background:linear-gradient(0deg,rgba(14,20,28,.88),rgba(14,20,28,.68) 11rem,transparent 26rem);animation:dim linear both;animation-timeline:--pin;animation-range:contain 20% contain 60%}
+.pin-h{animation:goes linear both;animation-timeline:--pin;animation-range:entry 68% entry 92%}.pin-t{animation:comes linear both;animation-timeline:--pin;animation-range:contain 32% contain 66%}.pin-t:focus-within{animation:none}
 }}
 @keyframes opens{from{clip-path:inset(36% 32% 8% 32%)}to{clip-path:inset(0)}}@keyframes nearer{from{scale:1.25}to{scale:1}}@keyframes dim{from{opacity:0}}@keyframes goes{to{opacity:0;translate:0 -5rem}}@keyframes comes{from{opacity:0;translate:0 5rem}}
 
