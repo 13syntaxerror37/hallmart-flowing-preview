@@ -460,5 +460,7 @@ select{border-radius:0;background-color:transparent}.touch .f>span:first-child{f
 @media (min-width:900px){.finder .hits{columns:2;column-gap:2.6rem}.finder .hits>*{break-inside:avoid}.finder .hit.cat{border:0;padding:.7rem .4rem 0}.finder [role=group]:has(.cat){display:flex;flex-wrap:wrap;gap:0 2.2rem}.finder [role=group]:has(.cat) .hit-h{width:100%}}
 @media (max-width:700px){.search-pop{padding:1rem 1rem .2rem;max-height:calc(100dvh - 13rem)}}
 .search-pop .hit:not(:has(.hit-c)) :is(.pic,svg.im,.nopic,.sk){grid-row:1/span 2!important}.card .why{color:var(--navy);font-weight:500}
+/* pages and panels scroll without a visible bar */
+html,body,dialog,.drawer-in{scrollbar-width:none}:is(html,body,dialog,.drawer-in)::-webkit-scrollbar{display:none}
 
 svg.im{display:block;max-width:100%;height:auto;overflow:hidden}.testbar a{font-weight:600}.demo{display:grid;gap:.7rem;max-width:28rem}.demo .btn{justify-content:space-between;gap:1rem;text-align:left}.demo span{font-weight:400;font-size:.9rem;color:var(--soft)}
